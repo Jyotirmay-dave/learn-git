@@ -6,7 +6,7 @@ class UserAuth {
         this.currentUser = null;
     }
  
-    // Register a new user
+    // Register a new user with userName, email and password
     registerUser(username, email, password) {
         const user = {
             id: this.users.length + 1,
