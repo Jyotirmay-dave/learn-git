@@ -15,6 +15,10 @@ class UserAuth {
         }
         return false;
     }
+
+    logout(){
+        return true;
+    }
 }
  
 // Export the class
