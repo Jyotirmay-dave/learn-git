@@ -16,6 +16,7 @@ class UserAuth {
         return false;
     }
 
+    //logout is this
     logout(){
         return true;
     }
